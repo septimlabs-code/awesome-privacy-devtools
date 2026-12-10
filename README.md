@@ -105,6 +105,8 @@ These are web apps — not extensions. The attack surface is one tab, one load. 
 
 - **[Septim Forge](https://septimforge.vercel.app)** — 22 tools. 16 free, 6 Pro ($9 lifetime). No server calls on tool pages.
 - **[Septim Vault](https://septimlabs.vercel.app/vault)** — Covered above in [Secret Management](#secret-management-dev).
+- **[Tool Dock](https://tooldockbox.com/)** — 109 zero-upload, offline-capable browser utilities for developers, PDF/EXIF privacy scrubbing, PII redaction before AI prompts, JSON/TOON conversion, and MCP config generation.
+
 
 > **Why this matters:** A browser extension has permission to read any site you have open. A client-side web app only sees the tab it's loaded in. The threat models are incomparable.
 
